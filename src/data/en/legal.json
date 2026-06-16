@@ -1,0 +1,32 @@
+{
+  "legal": {
+    "kicker": "Information",
+    "title": "Legal notice",
+    "intro": "Legal information about the BYTech Solutions website and its publisher.",
+    "updated": "Last updated: June 2026",
+    "ctaText": "A question about the site?",
+    "sections": [
+      { "heading": "Site publisher", "body": "The BYTech Solutions website is published by a freelance web developer. For any request, write to contact@bytech-solutions.fr." },
+      { "heading": "Publication manager", "body": "The publication manager is the site publisher, reachable at the contact email indicated above." },
+      { "heading": "Hosting", "body": "The site is hosted on professional infrastructure. The host’s details can be provided on request." },
+      { "heading": "Intellectual property", "body": "All content (text, visuals, code) on this site is protected. Any reproduction without prior permission is prohibited." },
+      { "heading": "Liability", "body": "BYTech Solutions strives to ensure the accuracy of the information published, without guaranteeing the complete absence of errors or interruptions." },
+      { "heading": "External links", "body": "The site may contain links to third-party sites whose content BYTech Solutions cannot be held responsible for." }
+    ]
+  },
+  "privacy": {
+    "kicker": "Information",
+    "title": "Privacy policy",
+    "intro": "How your data is collected, used and protected on this site.",
+    "updated": "Last updated: June 2026",
+    "ctaText": "Need a clarification?",
+    "sections": [
+      { "heading": "Data collected", "body": "Only the data you submit via the contact form (name, email, company, message) is collected." },
+      { "heading": "Purpose", "body": "This data is used solely to answer your request and contact you back. It is never sold or shared." },
+      { "heading": "Retention", "body": "Your data is kept for as long as needed to process your request, then deleted on request." },
+      { "heading": "Your rights", "body": "In accordance with GDPR, you have the right to access, rectify and delete your personal data." },
+      { "heading": "Cookies", "body": "This site uses no advertising tracking cookies. Only technical cookies may be required for it to function." },
+      { "heading": "Contact", "body": "To exercise your rights or ask a question, write to contact@bytech-solutions.fr." }
+    ]
+  }
+}

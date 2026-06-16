@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Support ponctuel",
+    "description": "Pour une intervention isolée, quand vous en avez besoin.",
+    "items": ["Corrections de bugs", "Petites modifications", "Conseils techniques", "Sans engagement"]
+  },
+  {
+    "name": "Maintenance régulière",
+    "description": "Pour garder un site sûr, à jour et performant dans la durée.",
+    "items": ["Mises à jour & sécurité", "Sauvegardes", "Suivi de performance", "Maintenance WordPress / WooCommerce"],
+    "featured": true
+  },
+  {
+    "name": "Évolutions sur demande",
+    "description": "Pour faire grandir votre site au rythme de votre activité.",
+    "items": ["Nouvelles fonctionnalités", "Amélioration continue", "Optimisation performance", "Documentation"]
+  }
+]

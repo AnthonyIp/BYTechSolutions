@@ -1,0 +1,71 @@
+[
+  {
+    "category": "Web development",
+    "items": [
+      { "name": "PHP", "abbr": "php", "description": "The robust foundation of many sites and web apps." },
+      { "name": "JavaScript", "abbr": "js", "description": "Makes your pages alive and interactive for visitors." },
+      { "name": "TypeScript", "abbr": "ts", "description": "Safer JavaScript, with fewer bugs in production." },
+      { "name": "React", "abbr": "rx", "description": "Modern, fluid interfaces that are easy to evolve." },
+      { "name": "Vue.js", "abbr": "vu", "description": "Reactive, lightweight interfaces that are pleasant to maintain." },
+      { "name": "Next.js", "abbr": "nx", "description": "Fast React applications optimised for SEO." }
+    ]
+  },
+  {
+    "category": "E-commerce & CMS",
+    "items": [
+      { "name": "WordPress", "abbr": "wp", "description": "A site your team can easily manage themselves." },
+      { "name": "WooCommerce", "abbr": "wc", "description": "Sell online with a flexible, scalable solution." },
+      { "name": "PrestaShop", "abbr": "ps", "description": "A complete e-commerce platform for rich catalogues." }
+    ]
+  },
+  {
+    "category": "Backend & frameworks",
+    "items": [
+      { "name": "Symfony", "abbr": "sy", "description": "Custom web apps that are structured and durable." },
+      { "name": "Laravel", "abbr": "lv", "description": "Quickly build reliable, maintainable business tools." },
+      { "name": "Node.js", "abbr": "no", "description": "Fast services and real-time integrations." },
+      { "name": "Express.js", "abbr": "ex", "description": "Build simple, performant web APIs and services." },
+      { "name": "NestJS", "abbr": "ne", "description": "Structure robust, scalable Node.js APIs and back-ends." }
+    ]
+  },
+  {
+    "category": "Automation & API",
+    "items": [
+      { "name": "n8n", "abbr": "n8", "description": "Automate repetitive tasks and connect your tools." },
+      { "name": "API REST", "abbr": "api", "description": "Let your software talk to each other." },
+      { "name": "Webhooks", "abbr": "wh", "description": "Trigger actions automatically at the right moment." }
+    ]
+  },
+  {
+    "category": "Databases",
+    "items": [
+      { "name": "MySQL", "abbr": "sql", "description": "Store your data reliably and efficiently." },
+      { "name": "PostgreSQL", "abbr": "pg", "description": "A solid base for complex data and queries." },
+      { "name": "MongoDB", "abbr": "mg", "description": "A flexible NoSQL database for evolving, schema-free data." }
+    ]
+  },
+  {
+    "category": "Tooling & industrialisation",
+    "items": [
+      { "name": "Git", "abbr": "git", "description": "Secure change tracking and easier evolutions." },
+      { "name": "Docker", "abbr": "dk", "description": "Reliable development and deployment environments." }
+    ]
+  },
+  {
+    "category": "Servers & deployment",
+    "items": [
+      { "name": "Linux", "abbr": "lx", "description": "Stable, secure, well-managed production servers." },
+      { "name": "Nginx", "abbr": "ng", "description": "Serve your sites fast and handle traffic efficiently." },
+      { "name": "CI/CD", "abbr": "ci", "description": "Deploy automatically, with no errors or downtime." }
+    ]
+  },
+  {
+    "category": "Monitoring & observability",
+    "items": [
+      { "name": "Sentry", "abbr": "se", "description": "Catch and fix errors before your users do." },
+      { "name": "New Relic", "abbr": "nr", "description": "Monitor application performance in real time." },
+      { "name": "Prometheus", "abbr": "pr", "description": "Continuously collect metrics from your services." },
+      { "name": "Grafana", "abbr": "gf", "description": "Visualise system health in clear dashboards." }
+    ]
+  }
+]

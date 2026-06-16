@@ -1,0 +1,181 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =========================================================================
+   DESIGN TOKENS — ported 1:1 from the Claude Design maquette (OKLCH).
+   Theming is driven by next-themes via the [data-theme] attribute.
+   ========================================================================= */
+@layer base {
+  :root,
+  [data-theme="light"] {
+    --bg: oklch(0.985 0.006 155);
+    --bg-2: oklch(0.965 0.009 158);
+    --surface: oklch(0.998 0.003 155);
+    --surface-2: oklch(0.975 0.007 158);
+    --text: oklch(0.24 0.02 162);
+    --text-2: oklch(0.46 0.018 162);
+    --text-3: oklch(0.6 0.015 162);
+    --border: oklch(0.9 0.012 160);
+    --border-2: oklch(0.84 0.015 160);
+    --accent: #16a34a;
+    --accent-strong: #0f7a39;
+    --accent-soft: #ddf3e5;
+    --mint: #4cd964;
+    --on-accent: #ffffff;
+    --shadow-sm: 0 1px 2px oklch(0.4 0.03 160 / 0.06), 0 1px 3px oklch(0.4 0.03 160 / 0.05);
+    --shadow: 0 10px 30px -12px oklch(0.4 0.04 160 / 0.18), 0 4px 10px -6px oklch(0.4 0.04 160 / 0.12);
+    --shadow-lg: 0 30px 60px -24px oklch(0.35 0.05 160 / 0.3);
+    --glass: oklch(0.985 0.006 155 / 0.72);
+    --radius: 0.9rem;
+    color-scheme: light;
+
+    /* shadcn/ui aliases mapped onto the design tokens */
+    --background: var(--bg);
+    --foreground: var(--text);
+    --card: var(--surface);
+    --card-foreground: var(--text);
+    --popover: var(--surface);
+    --popover-foreground: var(--text);
+    --primary: var(--accent);
+    --primary-foreground: var(--on-accent);
+    --secondary: var(--surface-2);
+    --secondary-foreground: var(--text);
+    --muted: var(--bg-2);
+    --muted-foreground: var(--text-3);
+    --input: var(--border);
+    --ring: var(--accent);
+  }
+
+  [data-theme="dark"] {
+    --bg: oklch(0.165 0.016 168);
+    --bg-2: oklch(0.195 0.02 168);
+    --surface: oklch(0.215 0.022 168);
+    --surface-2: oklch(0.245 0.024 168);
+    --text: oklch(0.96 0.012 158);
+    --text-2: oklch(0.74 0.016 158);
+    --text-3: oklch(0.6 0.016 160);
+    --border: oklch(0.31 0.022 168);
+    --border-2: oklch(0.38 0.026 168);
+    --accent: #3dd168;
+    --accent-strong: #4cd964;
+    --accent-soft: #15361f;
+    --mint: #5be076;
+    --on-accent: #0f2f1e;
+    --shadow-sm: 0 1px 2px oklch(0 0 0 / 0.4);
+    --shadow: 0 12px 34px -14px oklch(0 0 0 / 0.6), 0 4px 12px -8px oklch(0 0 0 / 0.5);
+    --shadow-lg: 0 36px 70px -28px oklch(0 0 0 / 0.7);
+    --glass: oklch(0.165 0.016 168 / 0.7);
+    color-scheme: dark;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.6;
+    transition: background 0.4s ease, color 0.4s ease;
+  }
+
+  ::selection {
+    background: var(--accent);
+    color: var(--on-accent);
+  }
+
+  ::placeholder {
+    color: var(--text-3);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 11px;
+    height: 11px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--bg-2);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--border-2);
+    border-radius: 8px;
+    border: 3px solid var(--bg-2);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--accent);
+  }
+}
+
+/* =========================================================================
+   COMPONENT-LEVEL UTILITIES (effects that are awkward as Tailwind classes)
+   ========================================================================= */
+@layer utilities {
+  .shimmer {
+    background: linear-gradient(90deg, var(--surface-2) 0%, var(--border) 40%, var(--surface-2) 80%);
+    background-size: 600px 100%;
+    animation: shimmer 1.5s linear infinite;
+  }
+
+  /* Hero/section background dot grid with radial mask */
+  .grid-mask {
+    background-image: linear-gradient(var(--border) 1px, transparent 1px),
+      linear-gradient(90deg, var(--border) 1px, transparent 1px);
+    background-size: 48px 48px;
+    opacity: 0.14;
+    -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 0%, #000 30%, transparent 75%);
+    mask-image: radial-gradient(ellipse 80% 70% at 50% 0%, #000 30%, transparent 75%);
+  }
+
+  /* Initial page loader — auto-dismisses via CSS so it works even without JS */
+  .page-loader {
+    animation: page-loader-out 0.55s ease forwards 0.85s;
+  }
+  @keyframes page-loader-out {
+    to {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .page-loader {
+      animation: page-loader-out 0.2s ease forwards 0.2s;
+    }
+  }
+
+  /* Sticky header glass effect once scrolled (toggled via data-scrolled) */
+  .site-header {
+    transition: background 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+  }
+  .site-header[data-scrolled="true"] {
+    background: var(--glass);
+    backdrop-filter: blur(16px) saturate(1.4);
+    -webkit-backdrop-filter: blur(16px) saturate(1.4);
+    box-shadow: var(--shadow-sm);
+    border-bottom-color: var(--border);
+  }
+}
+
+@layer base {
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}

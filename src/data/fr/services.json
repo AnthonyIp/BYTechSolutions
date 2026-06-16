@@ -1,0 +1,100 @@
+[
+  {
+    "icon": "site",
+    "title": "Création de site vitrine",
+    "problem": "Votre activité manque de visibilité ou votre site actuel ne rassure pas.",
+    "solution": "Un site clair, responsive, rapide et pensé pour convertir.",
+    "benefit": "Une présence pro qui inspire confiance et facilite le contact."
+  },
+  {
+    "icon": "cart",
+    "title": "Boutique e-commerce",
+    "problem": "Vous voulez vendre en ligne sans usine à gaz ingérable.",
+    "solution": "Une boutique WooCommerce / PrestaShop solide et évolutive.",
+    "benefit": "Vous vendez en autonomie, avec une base saine pour grandir."
+  },
+  {
+    "icon": "wp",
+    "title": "WordPress / WooCommerce",
+    "problem": "Vous voulez gérer votre contenu sans dépendre d’un dev.",
+    "solution": "Un WordPress propre, sécurisé et facile à administrer.",
+    "benefit": "Vous restez autonome au quotidien sur votre site."
+  },
+  {
+    "icon": "refonte",
+    "title": "Refonte de site existant",
+    "problem": "Votre site est lent, daté ou difficile à faire évoluer.",
+    "solution": "Refonte technique et visuelle, sans perdre votre SEO.",
+    "benefit": "Un site moderne, rapide et prêt pour la suite."
+  },
+  {
+    "icon": "code",
+    "title": "Symfony / Laravel",
+    "problem": "Vos besoins dépassent un simple CMS et demandent du sur-mesure.",
+    "solution": "Une application web robuste avec un framework PHP éprouvé.",
+    "benefit": "Un outil fiable, maintenable et taillé pour votre métier."
+  },
+  {
+    "icon": "stack3",
+    "title": "Application full-stack JS",
+    "problem": "Vous avez besoin d’une vraie application web, pas seulement d’un site.",
+    "solution": "Développement front et back en JavaScript / TypeScript (Node.js, Express, NestJS).",
+    "benefit": "Une application cohérente, rapide et évolutive, d’un bout à l’autre."
+  },
+  {
+    "icon": "ui",
+    "title": "Interface moderne React / Vue",
+    "problem": "Votre interface est statique, lente ou peu agréable à utiliser.",
+    "solution": "Des interfaces dynamiques en React, Vue.js ou Next.js, pensées pour l’usage.",
+    "benefit": "Une expérience fluide qui retient vos utilisateurs et facilite l’action."
+  },
+  {
+    "icon": "tool",
+    "title": "Outils internes",
+    "problem": "Vous bricolez avec des tableurs qui montrent leurs limites.",
+    "solution": "Un outil métier simple, conçu pour votre façon de travailler.",
+    "benefit": "Une équipe plus efficace sur un outil qui lui ressemble."
+  },
+  {
+    "icon": "api",
+    "title": "Intégration API",
+    "problem": "Vos outils ne communiquent pas entre eux.",
+    "solution": "Connexion fiable entre vos logiciels via leurs API.",
+    "benefit": "Moins de saisie manuelle, des données toujours à jour."
+  },
+  {
+    "icon": "auto",
+    "title": "Automatisation n8n",
+    "problem": "Vous perdez du temps sur des tâches répétitives.",
+    "solution": "Des workflows n8n qui automatisent vos process clés.",
+    "benefit": "Du temps gagné et moins d’erreurs au quotidien."
+  },
+  {
+    "icon": "perf",
+    "title": "Optimisation & performance",
+    "problem": "Votre site est lent et pénalise votre référencement.",
+    "solution": "Audit et optimisation du chargement, du code et du SEO technique.",
+    "benefit": "Un site plus rapide, mieux placé et plus agréable."
+  },
+  {
+    "icon": "server",
+    "title": "Serveurs & mise en production",
+    "problem": "Votre application doit tourner en production de façon stable et sécurisée.",
+    "solution": "Mise en place et configuration de serveurs de production (Linux, Nginx, CI/CD).",
+    "benefit": "Un hébergement maîtrisé, fiable et prêt à encaisser votre trafic."
+  },
+  {
+    "icon": "monitor",
+    "title": "Monitoring & observabilité",
+    "problem": "Vous découvrez les incidents trop tard, une fois les utilisateurs impactés.",
+    "solution": "Mise en place de Sentry, New Relic, Prometheus et Grafana pour tout surveiller.",
+    "benefit": "Une visibilité temps réel sur vos erreurs et performances, pour réagir vite."
+  },
+  {
+    "icon": "shield",
+    "title": "Maintenance & évolutions",
+    "problem": "Une fois en ligne, votre site est laissé sans suivi.",
+    "solution": "Mises à jour, sécurité, sauvegardes et nouvelles fonctionnalités.",
+    "benefit": "Un site qui reste sûr, à jour et qui continue d’évoluer."
+  }
+]

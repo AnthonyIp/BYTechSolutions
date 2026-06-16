@@ -1,0 +1,51 @@
+[
+  {
+    "icon": "site",
+    "title": "Build a professional website",
+    "problem": "You have no site, or one that no longer represents you.",
+    "solution": "A clear, fast, responsive showcase site centred on your clients.",
+    "benefit": "A credible image that turns visitors into enquiries."
+  },
+  {
+    "icon": "cart",
+    "title": "Sell online",
+    "problem": "You want to sell your products without relying on marketplaces.",
+    "solution": "An e-commerce store in your brand, easy to manage.",
+    "benefit": "A sales channel you own, ready to grow."
+  },
+  {
+    "icon": "refonte",
+    "title": "Modernise an existing site",
+    "problem": "Your site works but feels dated and slow.",
+    "solution": "A progressive redesign that preserves and modernises the existing.",
+    "benefit": "An up-to-date site without breaking everything."
+  },
+  {
+    "icon": "auto",
+    "title": "Automate repetitive tasks",
+    "problem": "Some manual actions come back every day.",
+    "solution": "n8n automations triggered by your business events.",
+    "benefit": "You refocus on what truly adds value."
+  },
+  {
+    "icon": "api",
+    "title": "Connect multiple tools",
+    "problem": "CRM, billing, emailing… each in its own corner.",
+    "solution": "API integrations that let your data flow.",
+    "benefit": "A coherent system where info is no longer re-entered."
+  },
+  {
+    "icon": "tool",
+    "title": "Build an internal tool",
+    "problem": "No off-the-shelf software really fits your process.",
+    "solution": "A custom tool, simple, centred on your use cases.",
+    "benefit": "A team that works faster, with fewer errors."
+  },
+  {
+    "icon": "perf",
+    "title": "Optimise a checkout funnel",
+    "problem": "A high cart-abandonment rate is hurting your sales.",
+    "solution": "A simplified, fast and reassuring funnel, step by step.",
+    "benefit": "A shorter purchase journey and a better conversion rate."
+  }
+]

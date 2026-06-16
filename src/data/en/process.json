@@ -1,0 +1,9 @@
+[
+  { "title": "Understand your need", "description": "We clarify your goal, constraints and priorities." },
+  { "title": "Define a fitting solution", "description": "I propose a simple, realistic, budget-aligned approach." },
+  { "title": "Design a clear interface", "description": "We structure flows and screens before coding." },
+  { "title": "Develop cleanly", "description": "Maintainable, documented code built to last." },
+  { "title": "Test and optimise", "description": "Checks, performance and fixes before launch." },
+  { "title": "Go live", "description": "A controlled deployment, with no nasty surprises." },
+  { "title": "Support evolutions", "description": "Ongoing support and improvements after delivery." }
+]

@@ -1,0 +1,9 @@
+[
+  { "title": "Comprendre votre besoin", "description": "On clarifie votre objectif, vos contraintes et vos priorités." },
+  { "title": "Définir une solution adaptée", "description": "Je propose une approche simple, réaliste et alignée au budget." },
+  { "title": "Concevoir une interface claire", "description": "On structure les parcours et les écrans avant de coder." },
+  { "title": "Développer proprement", "description": "Du code maintenable, documenté et pensé pour durer." },
+  { "title": "Tester et optimiser", "description": "Vérifications, performance et corrections avant la mise en ligne." },
+  { "title": "Mettre en ligne", "description": "Déploiement maîtrisé, sans mauvaise surprise." },
+  { "title": "Accompagner les évolutions", "description": "Support et améliorations continues après la livraison." }
+]

@@ -1,0 +1,100 @@
+[
+  {
+    "icon": "site",
+    "title": "Showcase website",
+    "problem": "Your business lacks visibility or your current site isn’t reassuring.",
+    "solution": "A clear, responsive, fast site designed to convert.",
+    "benefit": "A professional presence that builds trust and brings contacts."
+  },
+  {
+    "icon": "cart",
+    "title": "E-commerce store",
+    "problem": "You want to sell online without an unmanageable system.",
+    "solution": "A solid, scalable WooCommerce / PrestaShop store.",
+    "benefit": "You sell autonomously on a healthy base ready to grow."
+  },
+  {
+    "icon": "wp",
+    "title": "WordPress / WooCommerce",
+    "problem": "You want to manage content without depending on a dev.",
+    "solution": "A clean, secure, easy-to-administer WordPress.",
+    "benefit": "You stay autonomous on your site day to day."
+  },
+  {
+    "icon": "refonte",
+    "title": "Website redesign",
+    "problem": "Your site is slow, dated or hard to evolve.",
+    "solution": "Technical & visual rebuild without losing your SEO.",
+    "benefit": "A modern, fast site ready for what’s next."
+  },
+  {
+    "icon": "code",
+    "title": "Symfony / Laravel",
+    "problem": "Your needs go beyond a CMS and require custom work.",
+    "solution": "A robust web app built on a proven PHP framework.",
+    "benefit": "A reliable, maintainable tool tailored to your business."
+  },
+  {
+    "icon": "stack3",
+    "title": "Full-stack JS application",
+    "problem": "You need a real web application, not just a website.",
+    "solution": "Front and back development in JavaScript / TypeScript (Node.js, Express, NestJS).",
+    "benefit": "A coherent, fast and scalable application, end to end."
+  },
+  {
+    "icon": "ui",
+    "title": "Modern React / Vue interface",
+    "problem": "Your interface is static, slow or unpleasant to use.",
+    "solution": "Dynamic interfaces in React, Vue.js or Next.js, designed for real use.",
+    "benefit": "A smooth experience that keeps users and makes action easy."
+  },
+  {
+    "icon": "tool",
+    "title": "Internal tools",
+    "problem": "You’re patching things together with spreadsheets that hit limits.",
+    "solution": "A simple business tool built around how you actually work.",
+    "benefit": "A more efficient team on a tool that fits them."
+  },
+  {
+    "icon": "api",
+    "title": "API integration",
+    "problem": "Your tools don’t talk to each other.",
+    "solution": "Reliable connections between your software via their APIs.",
+    "benefit": "Less manual entry, data always in sync."
+  },
+  {
+    "icon": "auto",
+    "title": "n8n automation",
+    "problem": "You waste time on repetitive tasks.",
+    "solution": "n8n workflows that automate your key processes.",
+    "benefit": "Time saved and fewer day-to-day errors."
+  },
+  {
+    "icon": "perf",
+    "title": "Optimisation & performance",
+    "problem": "Your site is slow and hurts your ranking.",
+    "solution": "Audit and optimisation of loading, code and technical SEO.",
+    "benefit": "A faster site, better ranked and more pleasant to use."
+  },
+  {
+    "icon": "server",
+    "title": "Servers & production deployment",
+    "problem": "Your app needs to run in production reliably and securely.",
+    "solution": "Setup and configuration of production servers (Linux, Nginx, CI/CD).",
+    "benefit": "Controlled, reliable hosting ready to handle your traffic."
+  },
+  {
+    "icon": "monitor",
+    "title": "Monitoring & observability",
+    "problem": "You discover incidents too late, once users are affected.",
+    "solution": "Setup of Sentry, New Relic, Prometheus and Grafana to monitor everything.",
+    "benefit": "Real-time visibility on errors and performance, so you react fast."
+  },
+  {
+    "icon": "shield",
+    "title": "Maintenance & evolutions",
+    "problem": "Once live, your site is left without follow-up.",
+    "solution": "Updates, security, backups and new features.",
+    "benefit": "A site that stays safe, up to date and keeps evolving."
+  }
+]

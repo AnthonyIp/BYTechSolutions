@@ -1,0 +1,51 @@
+[
+  {
+    "icon": "site",
+    "title": "Créer un site professionnel",
+    "problem": "Vous n’avez pas de site, ou un site qui ne vous représente plus.",
+    "solution": "Un site vitrine clair, rapide et responsive, centré sur vos clients.",
+    "benefit": "Une image crédible qui transforme les visiteurs en prises de contact."
+  },
+  {
+    "icon": "cart",
+    "title": "Vendre en ligne",
+    "problem": "Vous voulez vendre vos produits sans dépendre des marketplaces.",
+    "solution": "Une boutique e-commerce à votre image, simple à gérer.",
+    "benefit": "Un canal de vente qui vous appartient, prêt à se développer."
+  },
+  {
+    "icon": "refonte",
+    "title": "Moderniser un site existant",
+    "problem": "Votre site fonctionne mais semble dépassé et lent.",
+    "solution": "Une refonte progressive qui préserve l’existant et le modernise.",
+    "benefit": "Un site remis au goût du jour sans tout casser."
+  },
+  {
+    "icon": "auto",
+    "title": "Automatiser des tâches répétitives",
+    "problem": "Certaines actions manuelles reviennent chaque jour.",
+    "solution": "Des automatisations n8n déclenchées par vos événements métier.",
+    "benefit": "Vous vous recentrez sur ce qui a vraiment de la valeur."
+  },
+  {
+    "icon": "api",
+    "title": "Connecter plusieurs outils",
+    "problem": "CRM, facturation, emailing… chacun dans son coin.",
+    "solution": "Des intégrations API qui font circuler vos données.",
+    "benefit": "Un système cohérent où l’information ne se ressaisit plus."
+  },
+  {
+    "icon": "tool",
+    "title": "Créer un outil interne",
+    "problem": "Aucun logiciel du marché ne colle vraiment à votre process.",
+    "solution": "Un outil sur-mesure, simple, centré sur vos cas d’usage.",
+    "benefit": "Une équipe qui travaille plus vite, avec moins d’erreurs."
+  },
+  {
+    "icon": "perf",
+    "title": "Optimiser un tunnel de commande",
+    "problem": "Un fort taux d’abandon de panier pénalise vos ventes.",
+    "solution": "Un tunnel simplifié, rapide et rassurant, étape par étape.",
+    "benefit": "Un parcours d’achat plus court et un meilleur taux de conversion."
+  }
+]

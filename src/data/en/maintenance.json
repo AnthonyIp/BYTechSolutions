@@ -1,0 +1,18 @@
+[
+  {
+    "name": "On-demand support",
+    "description": "For a one-off intervention, whenever you need it.",
+    "items": ["Bug fixes", "Small changes", "Technical advice", "No commitment"]
+  },
+  {
+    "name": "Regular maintenance",
+    "description": "To keep a site safe, updated and fast over time.",
+    "items": ["Updates & security", "Backups", "Performance monitoring", "WordPress / WooCommerce maintenance"],
+    "featured": true
+  },
+  {
+    "name": "Evolutions on request",
+    "description": "To grow your site at the pace of your business.",
+    "items": ["New features", "Continuous improvement", "Performance optimisation", "Documentation"]
+  }
+]

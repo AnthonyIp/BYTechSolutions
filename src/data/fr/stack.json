@@ -1,0 +1,71 @@
+[
+  {
+    "category": "Développement web",
+    "items": [
+      { "name": "PHP", "abbr": "php", "description": "Le socle robuste de nombreux sites et applications web." },
+      { "name": "JavaScript", "abbr": "js", "description": "Rend vos pages vivantes et interactives côté visiteur." },
+      { "name": "TypeScript", "abbr": "ts", "description": "Du JavaScript plus fiable, avec moins de bugs en production." },
+      { "name": "React", "abbr": "rx", "description": "Des interfaces modernes, fluides et faciles à faire évoluer." },
+      { "name": "Vue.js", "abbr": "vu", "description": "Des interfaces réactives et légères, agréables à maintenir." },
+      { "name": "Next.js", "abbr": "nx", "description": "Des applications React rapides et optimisées pour le SEO." }
+    ]
+  },
+  {
+    "category": "E-commerce & CMS",
+    "items": [
+      { "name": "WordPress", "abbr": "wp", "description": "Créer un site administrable facilement par votre équipe." },
+      { "name": "WooCommerce", "abbr": "wc", "description": "Vendre en ligne avec une solution flexible et évolutive." },
+      { "name": "PrestaShop", "abbr": "ps", "description": "Une plateforme e-commerce complète pour catalogues riches." }
+    ]
+  },
+  {
+    "category": "Backend & frameworks",
+    "items": [
+      { "name": "Symfony", "abbr": "sy", "description": "Des applications web sur-mesure, structurées et durables." },
+      { "name": "Laravel", "abbr": "lv", "description": "Développer vite des outils métiers fiables et maintenables." },
+      { "name": "Node.js", "abbr": "no", "description": "Des services rapides et des intégrations en temps réel." },
+      { "name": "Express.js", "abbr": "ex", "description": "Construire des API et services web simples et performants." },
+      { "name": "NestJS", "abbr": "ne", "description": "Structurer des API et back-ends Node.js robustes et évolutifs." }
+    ]
+  },
+  {
+    "category": "Automatisation & API",
+    "items": [
+      { "name": "n8n", "abbr": "n8", "description": "Automatiser des tâches répétitives et connecter vos outils." },
+      { "name": "API REST", "abbr": "api", "description": "Faire communiquer vos logiciels entre eux." },
+      { "name": "Webhooks", "abbr": "wh", "description": "Déclencher des actions automatiquement au bon moment." }
+    ]
+  },
+  {
+    "category": "Bases de données",
+    "items": [
+      { "name": "MySQL", "abbr": "sql", "description": "Stocker vos données de façon fiable et performante." },
+      { "name": "PostgreSQL", "abbr": "pg", "description": "Une base solide pour des données et requêtes complexes." },
+      { "name": "MongoDB", "abbr": "mg", "description": "Une base NoSQL souple pour des données flexibles et évolutives." }
+    ]
+  },
+  {
+    "category": "Outils & industrialisation",
+    "items": [
+      { "name": "Git", "abbr": "git", "description": "Sécuriser le suivi des modifications et faciliter les évolutions." },
+      { "name": "Docker", "abbr": "dk", "description": "Fiabiliser les environnements de développement et de déploiement." }
+    ]
+  },
+  {
+    "category": "Serveurs & déploiement",
+    "items": [
+      { "name": "Linux", "abbr": "lx", "description": "Des serveurs de production stables, sécurisés et maîtrisés." },
+      { "name": "Nginx", "abbr": "ng", "description": "Servir vos sites rapidement et gérer le trafic efficacement." },
+      { "name": "CI/CD", "abbr": "ci", "description": "Déployer automatiquement, sans erreur ni temps d’arrêt." }
+    ]
+  },
+  {
+    "category": "Monitoring & observabilité",
+    "items": [
+      { "name": "Sentry", "abbr": "se", "description": "Détecter et corriger les erreurs avant vos utilisateurs." },
+      { "name": "New Relic", "abbr": "nr", "description": "Surveiller les performances applicatives en temps réel." },
+      { "name": "Prometheus", "abbr": "pr", "description": "Collecter en continu les métriques de vos services." },
+      { "name": "Grafana", "abbr": "gf", "description": "Visualiser l’état de vos systèmes dans des tableaux de bord clairs." }
+    ]
+  }
+]
