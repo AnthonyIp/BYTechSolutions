@@ -3,7 +3,7 @@ import { locales } from "@/lib/i18n";
 
 export const dynamic = "force-static";
 
-const SITE_URL = "https://bytech-solutions.fr";
+const SITE_URL = "https://bytechsolutions.fr";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = ["", "/mentions-legales", "/confidentialite"];

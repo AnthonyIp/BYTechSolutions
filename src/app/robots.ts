@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 export const dynamic = "force-static";
 
-const SITE_URL = "https://bytech-solutions.fr";
+const SITE_URL = "https://bytechsolutions.fr";
 
 export default function robots(): MetadataRoute.Robots {
   return {

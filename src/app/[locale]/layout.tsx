@@ -48,7 +48,7 @@ export async function generateMetadata({
   const { seo } = dict;
 
   return {
-    metadataBase: new URL("https://bytech-solutions.fr"),
+    metadataBase: new URL("https://bytechsolutions.fr"),
     title: seo.title,
     description: seo.description,
     alternates: {
@@ -95,7 +95,7 @@ export default async function LocaleLayout({
     name: "BYTech Solutions",
     description: dict.seo.description,
     email: ui.contactEmail,
-    url: `https://bytech-solutions.fr/${locale}`,
+    url: `https://bytechsolutions.fr/${locale}`,
     areaServed: "FR",
     knowsLanguage: ["fr", "en"],
     serviceType: dict.services.map((s) => s.title),

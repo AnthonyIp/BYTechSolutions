@@ -6,7 +6,7 @@
     "updated": "Dernière mise à jour : juin 2026",
     "ctaText": "Une question sur le site ?",
     "sections": [
-      { "heading": "Éditeur du site", "body": "Le site BYTech Solutions est édité par un développeur web freelance. Pour toute demande, écrivez à contact@bytech-solutions.fr." },
+      { "heading": "Éditeur du site", "body": "Le site BYTech Solutions est édité par un développeur web freelance. Pour toute demande, écrivez à contact@bytechsolutions.fr." },
       { "heading": "Responsable de publication", "body": "Le responsable de la publication est l’éditeur du site, joignable à l’adresse e-mail de contact indiquée ci-dessus." },
       { "heading": "Hébergement", "body": "Le site est hébergé sur une infrastructure professionnelle. Les coordonnées de l’hébergeur peuvent être communiquées sur simple demande." },
       { "heading": "Propriété intellectuelle", "body": "L’ensemble des contenus (textes, visuels, code) présents sur ce site est protégé. Toute reproduction sans autorisation préalable est interdite." },
@@ -26,7 +26,7 @@
       { "heading": "Durée de conservation", "body": "Vos données sont conservées le temps nécessaire au traitement de votre demande, puis supprimées sur simple demande." },
       { "heading": "Vos droits", "body": "Conformément au RGPD, vous disposez d’un droit d’accès, de rectification et de suppression de vos données personnelles." },
       { "heading": "Cookies", "body": "Ce site n’utilise aucun cookie de suivi publicitaire. Seuls des cookies techniques peuvent être nécessaires à son bon fonctionnement." },
-      { "heading": "Contact", "body": "Pour exercer vos droits ou poser une question, écrivez à contact@bytech-solutions.fr." }
+      { "heading": "Contact", "body": "Pour exercer vos droits ou poser une question, écrivez à contact@bytechsolutions.fr." }
     ]
   }
 }

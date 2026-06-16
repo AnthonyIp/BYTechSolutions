@@ -6,12 +6,21 @@
 [build.environment]
   NODE_VERSION = "22"
 
-# Default locale: redirect the bare root to /fr
+# Geo-based locale redirect, evaluated at the CDN edge (force = true so it wins
+# over the static out/index.html). Rules are matched top-to-bottom, first hit wins:
+# visitors geolocated in France go to /fr/, everyone else to /en/.
 [[redirects]]
   from = "/"
   to = "/fr/"
   status = 302
-  force = false
+  force = true
+  conditions = {Country = ["FR"]}
+
+[[redirects]]
+  from = "/"
+  to = "/en/"
+  status = 302
+  force = true
 
 # Security headers
 [[headers]]

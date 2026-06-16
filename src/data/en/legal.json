@@ -6,7 +6,7 @@
     "updated": "Last updated: June 2026",
     "ctaText": "A question about the site?",
     "sections": [
-      { "heading": "Site publisher", "body": "The BYTech Solutions website is published by a freelance web developer. For any request, write to contact@bytech-solutions.fr." },
+      { "heading": "Site publisher", "body": "The BYTech Solutions website is published by a freelance web developer. For any request, write to contact@bytechsolutions.fr." },
       { "heading": "Publication manager", "body": "The publication manager is the site publisher, reachable at the contact email indicated above." },
       { "heading": "Hosting", "body": "The site is hosted on professional infrastructure. The host’s details can be provided on request." },
       { "heading": "Intellectual property", "body": "All content (text, visuals, code) on this site is protected. Any reproduction without prior permission is prohibited." },
@@ -26,7 +26,7 @@
       { "heading": "Retention", "body": "Your data is kept for as long as needed to process your request, then deleted on request." },
       { "heading": "Your rights", "body": "In accordance with GDPR, you have the right to access, rectify and delete your personal data." },
       { "heading": "Cookies", "body": "This site uses no advertising tracking cookies. Only technical cookies may be required for it to function." },
-      { "heading": "Contact", "body": "To exercise your rights or ask a question, write to contact@bytech-solutions.fr." }
+      { "heading": "Contact", "body": "To exercise your rights or ask a question, write to contact@bytechsolutions.fr." }
     ]
   }
 }

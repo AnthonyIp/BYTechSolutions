@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<!--
+  Static detection form for Netlify Forms.
+  The real form is rendered by React (ContactSection.tsx) and submitted via
+  fetch() to this path. Netlify scans deployed HTML at build time for a form
+  with a matching name + fields, so this file MUST list every field name.
+  Keep it in sync with ContactSection.tsx.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Netlify form detection</title>
+  </head>
+  <body>
+    <form name="contact" netlify netlify-honeypot="bot-field" hidden>
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+      <input type="text" name="company" />
+      <input type="text" name="type" />
+      <input type="text" name="budget" />
+      <textarea name="message"></textarea>
+      <input type="text" name="consent" />
+      <input type="text" name="bot-field" />
+    </form>
+  </body>
+</html>
